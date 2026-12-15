@@ -2,10 +2,10 @@
 
 Python client for the Peyk delivery API: send push notifications to Android, iOS and Web from your server, and register devices from Python apps. It is a thin, dependency-light layer (only `requests`) with validation, safe retries and typed results.
 
-**Author:** CyberHuginn  
+**Author:** Fardad Noavar  
 **Organization:** Fardad Noavar  
-**Website:** [cyberhuginn.com](https://cyberhuginn.com)  
-**Contact:** contact@cyberhuginn.com
+**Website:** [fardadnoavar.ir](https://fardadnoavar.ir)  
+**Contact:** info@fardadnoavar.ir
 
 ## Installation
 
